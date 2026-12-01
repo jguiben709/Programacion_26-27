@@ -2,6 +2,7 @@ package tema3.cadenas;
 
 public class Ejercicio2 {
 
+
     static void main() {
         /*
         Haz un metodo boolean sonValidos(String em, String pa)
