@@ -7,8 +7,18 @@ public class Ejercicio1 {
 
         //Busca todas las veces que aparece la subcadena "de" en el texto
         //indicando la posición donde aparece
+        int contador = 0;
+        int indice = 0;
+        do {
+            indice = cadena.indexOf("de", indice);
+            if (indice != -1) {
+                IO.println("Encontrado 'de' en " + indice);
+                indice += 2;
+                contador++;
+            }
+        } while (indice != -1);
 
-
+        IO.println("La cadena 'de' aparece " + contador + " veces");
 
     }
 }
