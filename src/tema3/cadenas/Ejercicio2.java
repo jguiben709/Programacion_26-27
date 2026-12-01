@@ -50,6 +50,39 @@ public class Ejercicio2 {
         return valido;
     }
 
+    static void sonValidosExc(String em, String pa) throws Exception {
+        //EMAIL -------------------------------------------
+        //@
+        if (!em.contains("@")) {
+            throw new Exception("No contiene @");
+        }
+        //Dominios
+        if (!em.contains(".com") && !em.contains(".es")) {
+            throw new Exception("Email con dominio no válido");
+        }
+
+        //PASSWORD ----------------------------------------
+        //Longitud
+        if (pa.length() <= 10) {
+            throw new Exception("Password demasiado corto");
+        }
+        //Mayúsuculas
+        int contador=0;
+        for(int i=0; i < pa.length(); i++) {
+            if (Character.isUpperCase(pa.charAt(i))) {
+                contador++;
+            }
+        }
+        if (contador < 3) {
+            throw new Exception("No hay suficientes mayúsculas en la contraseña");
+        }
+        //Símbolos
+        if (!pa.contains("#") && !pa.contains("?") && !pa.contains("@") &&
+                !pa.contains("$") && !pa.contains("%") && !pa.contains("&") ) {
+            throw new Exception("Password no contiene ningún símbolo (#, ?, @, $, %, &)");
+        }
+    }
+
     static void main() {
         /*
         Haz un metodo 'boolean sonValidos(String em, String pa)'
@@ -70,6 +103,12 @@ public class Ejercicio2 {
             IO.println("Credenciales válidas");
         } else {
             IO.println("Credenciales no válidas");
+        }
+
+        try {
+            sonValidosExc(email, password);
+        } catch (Exception ex) {
+            IO.println(ex.getMessage());
         }
 
 
