@@ -2,10 +2,57 @@ package tema3.cadenas;
 
 public class Ejercicio2 {
 
+    /**
+     * Comprueba que email y password son válidos
+     * @param em
+     * @param pa
+     * @return
+     */
+    static boolean sonValidos(String em, String pa) {
+        boolean valido = true;
+
+        //EMAIL -------------------------------------------
+        //@
+        if (!em.contains("@")) {
+            IO.println("Email no válido (@)");
+            valido = false;
+        }
+        //Dominios
+        if (!em.contains(".com") && !em.contains(".es")) {
+            IO.println("Email con dominio no válido");
+            valido = false;
+        }
+
+        //PASSWORD ----------------------------------------
+        //Longitud
+        if (pa.length() <= 10) {
+            IO.println("Password demasiado corto");
+            valido = false;
+        }
+        //Mayúsuculas
+        int contador=0;
+        for(int i=0; i < pa.length(); i++) {
+            if (Character.isUpperCase(pa.charAt(i))) {
+                contador++;
+            }
+        }
+        if (contador < 3) {
+            IO.println("No hay suficientes mayúsculas en la contraseña");
+            valido = false;
+        }
+        //Símbolos
+        if (!pa.contains("#") && !pa.contains("?") && !pa.contains("@") &&
+                !pa.contains("$") && !pa.contains("%") && !pa.contains("&") ) {
+            IO.println("Password no contiene ningún símbolo (#, ?, @, $, %, &)");
+            valido = false;
+        }
+
+        return valido;
+    }
 
     static void main() {
         /*
-        Haz un metodo boolean sonValidos(String em, String pa)
+        Haz un metodo 'boolean sonValidos(String em, String pa)'
         que compruebe que:
             - El email contiene la @
             - El email contiene .com o .es
@@ -16,8 +63,14 @@ public class Ejercicio2 {
             Si no cumple alguna que pinte el mensaje: email o password no válido
         */
 
-        String email = "javierprofe@gmail.com";
-        String password = "JAVIERprofe1234?";
+        String email = "javierprofegmail.co";
+        String password = "JRp1234";
+
+        if (sonValidos(email, password)) {
+            IO.println("Credenciales válidas");
+        } else {
+            IO.println("Credenciales no válidas");
+        }
 
 
     }
