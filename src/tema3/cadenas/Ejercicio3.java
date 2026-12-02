@@ -10,10 +10,17 @@ public class Ejercicio3 {
             • Salida del metodo: "JAVA - PYTHON - JAVASCRIPT - C++"
          */
 
+        String cadena = "  java,  python, javascript,   c++  ";
+        String resultado;
 
+        String[] trozos = cadena.split(",");
+        for(int i=0; i < trozos.length; i++) {
+            trozos[i] = trozos[i].strip().toUpperCase();
+            IO.println("|" + trozos[i] + "|");
+        }
 
-
-
+        resultado = String.join(" - ", trozos);
+        IO.println("Cadena reconstruida: " + resultado);
 
 
     }
