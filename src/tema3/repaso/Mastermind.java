@@ -128,8 +128,10 @@ public class Mastermind {
         for(int i=0; i < numeroAdivinar.length; i++) {
             numeroAdivinar[i] = generarAleatorio(1,9);
         }
+        pintarNumero(numeroAdivinar); //Esto luego se quita
         IO.println("ADIVINA EL NÚMERO DE 4 CIFRAS QUE ESTOY PENSANDO");
 
+        //Mientras queden intentos.
         while (numIntentos > 0) {
             numUsuario = pedirNumero();
             if (iguales(numeroAdivinar, numUsuario)) {
