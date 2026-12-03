@@ -11,7 +11,6 @@ public class Mastermind {
 
     */
 
-
     static void main() {
 
     }
