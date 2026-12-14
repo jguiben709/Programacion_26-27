@@ -11,7 +11,8 @@ public class EncuestaHotel {
      *     IllegalArgument Si alguna valoración no está entre 1 y 5
      */
     public static int[] contarPorPuntuacion(int[] valoraciones) {
-        int[] puntuaciones = new int[6];
+        int[] puntuaciones = new int[6]; //Variables contador para cada nota
+        //puntuaciones[1] --> cuántos 1 hay
 
         for(int i=0; i < valoraciones.length; i++) {
             if (valoraciones[i] >= 1 && valoraciones[i] <= 5) {
@@ -52,6 +53,8 @@ public class EncuestaHotel {
         int maximo = Integer.MIN_VALUE;
         int posicion_max = 0;
 
+        //conteos = { 0, 3, 2, 5, 6, 8 }
+        //               1  2  3  4  5
         for(int i=0; i < conteos.length; i++) {
             if (conteos[i] >= maximo) {
                 maximo = conteos[i];

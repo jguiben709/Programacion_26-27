@@ -15,6 +15,7 @@ public class MensajeSensores {
         String[] trozos = mensaje.split(";");
         //Buscamos la clave en los trozos a partir del 1
         for(int i=1; i < trozos.length; i++) {
+            //Buscar la clave con el igual en el trozo
             posicion = trozos[i].indexOf(clave + "=");
             //Encontramos la clave
             if (posicion >= 0) {

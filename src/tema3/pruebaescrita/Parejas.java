@@ -29,7 +29,7 @@ public class Parejas {
     static final Random RANDOM = new Random();
 
     /** Pon true para ejecutar las pruebas automáticas en lugar de jugar. */
-    static final boolean MODO_PRUEBAS = false;
+    static final boolean MODO_PRUEBAS = true;
 
     // ============================ PROGRAMA PRINCIPAL ============================
     // (ya hecho, no hace falta modificarlo)
@@ -144,9 +144,13 @@ public class Parejas {
 
         for(int i=0; i < TAM; i++) {
             for (int j = 0; j < TAM; j++) {
-                temp = tablero[i][j];
+
+                //Genero aleatoriamente una i,j donde voy a intercambiar la carta
                 posFila = generarAleatorio(0,3);
                 posCol = generarAleatorio(0,3);
+
+                //Intercambiar valores
+                temp = tablero[i][j];
                 tablero[i][j] = tablero[posFila][posCol];
                 tablero[posFila][posCol] = temp;
             }
