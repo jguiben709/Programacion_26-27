@@ -86,7 +86,11 @@ public class Personaje {
     //-------------------------------------------------------------------------------
     //MÉTODOS COMPORTAMIENTO
     public void recibirDanio(int puntosGolpe) {
-        this.vida = this.vida - puntosGolpe;
+        if (this.vida - puntosGolpe < 0) {
+            this.vida = 0;
+        } else {
+            this.vida = this.vida - puntosGolpe;
+        }
     }
 
     public void golpear(Personaje personaje) {
