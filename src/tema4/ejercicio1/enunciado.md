@@ -22,7 +22,7 @@ Incrementan los dos contadores, el de incidencias
 y el de incidencias abiertas
 
 ### Getters
-- id, descripcion, prioridad, abierta
+- id, descripcion, prioridad, abierta, incidenciasAbiertas
 
 ### Setters
 - descripcion, prioridad, abierta
@@ -32,3 +32,12 @@ y el de incidencias abiertas
 ### Métodos
 - cerrar() -> si está abierta la cierra
 Decrementa el contador de incidencias abiertas
+
+
+# CLASE PRUEBA
+- main
+- Crea 5 incidencias por defecto
+- Crea una sexta de prioridad alta
+- Cierra tres incidencias
+- Muestra las seis incidencias
+- Muestra el contador de incidencias abiertas
