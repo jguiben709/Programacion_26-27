@@ -35,6 +35,11 @@ public class Prueba {
             IO.println("Tonto, no metas kilómetros negativos");
         }
         IO.println(c2);
+
+        c2.recorrer(10).recorrer(20).recorrer(20);
+        IO.println(c2);
+
+        Coche vacio = new Coche();
     }
 
 }
