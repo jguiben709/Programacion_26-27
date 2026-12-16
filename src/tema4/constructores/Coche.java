@@ -1,4 +1,4 @@
-package tema4.ejemplo2;
+package tema4.constructores;
 
 public class Coche {
 

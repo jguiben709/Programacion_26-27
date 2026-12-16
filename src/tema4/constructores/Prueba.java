@@ -1,6 +1,4 @@
-package tema4.ejemplo2;
-
-import tema4.ejemplo1.Armadura;
+package tema4.constructores;
 
 public class Prueba {
 

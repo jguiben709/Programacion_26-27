@@ -1,4 +1,4 @@
-package tema4.ejemplo1;
+package tema4.introduccion;
 
 import java.util.Random;
 
