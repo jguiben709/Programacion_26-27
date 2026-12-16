@@ -7,7 +7,7 @@
 - Enum prioridad (ALTA, MEDIA, BAJA)
 - boolean abierta
 
-### Miembro de clase
+### Miembros de clase
 - int contadorIncidencias = 0
 - int incidenciasAbiertas = 0 
 
@@ -25,9 +25,10 @@ y el de incidencias abiertas
 - id, descripcion, prioridad, abierta, incidenciasAbiertas
 
 ### Setters
-- descripcion, prioridad, abierta
+- descripcion, prioridad
 
 ### ToString
+- id, descripcion, prioridad, abierta
 
 ### Métodos
 - cerrar() -> si está abierta la cierra
