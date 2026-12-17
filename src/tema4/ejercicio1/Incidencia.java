@@ -1,5 +1,7 @@
 package tema4.ejercicio1;
 
+import java.util.Objects;
+
 public class Incidencia {
     private static int contadorIncidencias = 0;
     private static int incidenciasAbiertas = 0;
@@ -73,6 +75,18 @@ public class Incidencia {
         sb.append(", abierta=").append(abierta);
         sb.append('}');
         return sb.toString();
+    }
+
+    @Override
+    public boolean equals(Object o) {
+        if (o == null || getClass() != o.getClass()) return false;
+        Incidencia that = (Incidencia) o;
+        return abierta == that.abierta && Objects.equals(descripcion, that.descripcion) && prioridad == that.prioridad;
+    }
+
+    @Override
+    public int hashCode() {
+        return Objects.hash(descripcion, prioridad, abierta);
     }
 
     public void cerrar() {
